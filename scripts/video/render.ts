@@ -29,7 +29,8 @@ for (const [i, segment] of storyFor(standIn ?? true).entries()) {
   const spoken = join(work, `${segment.id}.aiff`);
   run("/usr/bin/say", ["-v", "Samantha", "-r", "172", "-o", spoken, segment.voice]);
   const seconds = Number(run(FFPROBE, ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", spoken]));
-  const length = Math.max(seconds + 0.7, files.length * 1.4);
+  // The pause after each line also keeps the whole above the two-minute minimum.
+  const length = Math.max(seconds + 1.3, files.length * 1.6);
   const padded = join(work, `${segment.id}.wav`);
   run(FFMPEG, ["-v", "error", "-y", "-i", spoken, "-af", "apad", "-t", length.toFixed(3), "-ar", "48000", "-ac", "2", padded]);
   voices.push(quote(padded));

@@ -33,3 +33,16 @@ their tokens and claimed a reward after each run. Full transaction lists: [block
 - 31 transactions (deploy and both runs) read back from the chain: all succeeded.
 - Vault state: withdrawal #1 is Blocked, #2 is Passed, treasury 0.0009 tBNB, nothing owed to voters.
 - Cost to the shared wallet: 0.00297 tBNB net (0.00387 sent out, 0.0009 returned as the allowed payout).
+
+## Runs filmed for the demo video (2026-12-26)
+
+The same setup, run again from the web app: the ballots were cast through its buttons, each signed outside the
+browser with a test key.
+
+| Step | Withdrawal #3: BLOCKED | Withdrawal #4: ALLOWED |
+|---|---|---|
+| Team queues half the treasury | [tx](https://testnet.bscscan.com/tx/0xea0266d7fd7abb1b509c66d56f249af8828ef03a2fa70c9ac491b9f7b7c933e6) | [tx](https://testnet.bscscan.com/tx/0x8be7fc4f8df9a93f0213d2c623d85782e5f84cad54816b9ccbbd4d4b7cabcb0d) |
+| Sealed ballot, holder 1 (15,000 tokens) | [objects](https://testnet.bscscan.com/tx/0xafc86adb58930c350dd84ee1ce8105b24799594ee09f4d1a4cf2cd2aed5509b3) | [no objection](https://testnet.bscscan.com/tx/0xf80ba1864736698de2aeca24cee3965660bd0e9b90562dde61e48714c1b5919e) |
+| Sealed ballot, holder 2 (5,000 tokens) | [no objection](https://testnet.bscscan.com/tx/0x04734b4f7141468759c83cfa1af3dc374bc782985acc11021012b3a679352aba) | [no objection](https://testnet.bscscan.com/tx/0xa3c1f65f6ad3d775bbf75b5758018aa20f75f31e8a9b6a9c5b3b25787c0cec53) |
+| Voting closed | [tx](https://testnet.bscscan.com/tx/0xb271b3be7f9391853ef32ef874c5602e15845d2fcf3f1f2401f8ff87d4e09035) | [tx](https://testnet.bscscan.com/tx/0x983f479a1b6aa0cace7416809564297d9b67da40707eb078eca773e96580e898) |
+| Verdict published with proof | [blocked](https://testnet.bscscan.com/tx/0x4e4be5f27fa356f8fe9b0c6368da6af24af594a0e51a85bd6025f0713071d559) | [passed](https://testnet.bscscan.com/tx/0x5b421ca7985a89789b8052f4a75d70745b029f0075c11f3d3b597b451c6437c0) |
