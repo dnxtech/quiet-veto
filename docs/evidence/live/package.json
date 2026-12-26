@@ -1,0 +1,16 @@
+{
+  "name": "quiet-veto-scripts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "smoke": "tsx --env-file=../.env smoke.ts",
+    "demo": "tsx --env-file=../.env demo.ts"
+  },
+  "dependencies": {
+    "@zama-fhe/sdk": "3.10.0",
+    "viem": "^2.58.15"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16"
+  }
+}

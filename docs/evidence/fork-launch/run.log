@@ -1,0 +1,15 @@
+Ran 1 test for test/Launch.fork.t.sol:LaunchForkTest
+[PASS] test_launchTradeAndQueue() (gas: 18053780)
+Logs:
+  LOCAL FORK of BSC testnet, copied at block 150689269
+  A simulation: no address or transaction below exists on any live chain.
+  1. [fork] launched through the Flap Portal code, token 0x4486C684482A34665aba582942a80C4E9c9c7777
+     [fork] the factory made this vault 0x4b15dff5e440366F823cb7F6eeBAF7F7D1263f66
+  2. [fork] tax from simulated trades, vetoable treasury (wei) 29845633941066998
+     [fork] ballot reward pool (wei) 3316181549007444
+  3. [fork] the team queued a withdrawal (wei) 14922816970533499
+  4. [fork] voting window skipped forward and closed, with no ballots cast here
+     a fork cannot decrypt, so sealed ballots and verdicts are shown live on testnet
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 19.36s (17.77s CPU time)
+Ran 1 test suite in 19.36s (19.36s CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)

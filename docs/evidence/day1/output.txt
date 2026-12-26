@@ -1,0 +1,100 @@
+# forge 1.11.0, run 2026-12-25 against public BSC RPCs (fork at latest block)
+
+Ran 1 test for test/Day1Fhe.t.sol:Day1Fhe
+[PASS] test_clonedContractRunsFheOnBscTestnetFork() (gas: 1627805)
+Logs:
+  gas, first check-in FHE ops 189204
+  gas, later check-in FHE ops 167851
+  0x4c523e853439e532605c543df71984ed89914909d8ff00000000000000610000
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 5.69s (5.67s CPU time)
+
+Ran 2 tests for test/Day1Unaudited.t.sol:Day1Unaudited
+[PASS] test_mainnet_control_unauditedRefused() (gas: 62735555)
+Logs:
+  0x49677ae4
+
+[PASS] test_testnet_unauditedFactoryLaunchesAndReceivesTax() (gas: 68321881)
+Logs:
+  block 150556951
+  token 0x565C32758F080Aa316886F03D5C800183B577777
+  vault 0x9dCBCFDBaA0A85700307b0467F681ed98BA7262a
+  vault revenue (wei) 791666666666666666
+
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 12.63s (17.48s CPU time)
+
+Ran 3 tests for test/Day1Unaudited.t.sol:Day1Demo
+[PASS] test_demo_smallBudgetAndUntaxedLock() (gas: 68996774)
+Logs:
+  bought, % of supply x100 2346
+  round trips 2
+  vault revenue from a 0.5 tBNB trader (wei) 28617475258230047
+  trader tBNB left (wei) 100000000000000000
+
+[PASS] test_mainnet_control_unauditedRefused() (gas: 62735555)
+Logs:
+  0x49677ae4
+
+[PASS] test_testnet_unauditedFactoryLaunchesAndReceivesTax() (gas: 68321881)
+Logs:
+  block 150556957
+  token 0x565C32758F080Aa316886F03D5C800183B577777
+  vault 0x9dCBCFDBaA0A85700307b0467F681ed98BA7262a
+  vault revenue (wei) 791666666666666666
+
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 19.61s (32.22s CPU time)
+
+Ran 3 tests for test/Day1Unaudited.t.sol:Day1AntiFarmer
+[PASS] test_af_shortWindows() (gas: 197201094)
+Logs:
+  antiFarmer 0 vault wei 33161815490074442
+  antiFarmer 60 vault wei 33161815490074442
+  antiFarmer 600 vault wei 33161815490074442
+
+[PASS] test_mainnet_control_unauditedRefused() (gas: 62735533)
+Logs:
+  0x49677ae4
+
+[PASS] test_testnet_unauditedFactoryLaunchesAndReceivesTax() (gas: 68321859)
+Logs:
+  block 150556957
+  token 0x565C32758F080Aa316886F03D5C800183B577777
+  vault 0x9dCBCFDBaA0A85700307b0467F681ed98BA7262a
+  vault revenue (wei) 791666666666666666
+
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 19.61s (32.36s CPU time)
+
+Ran 4 tests for test/Day1Unaudited.t.sol:Day1Gate
+[PASS] test_gate_minimumSeedOneSalt() (gas: 115409883)
+Logs:
+  min poolQuote, poolToken = totalSupply (wei) 1250000000000000000
+  0xa32ef056000000000000000000000000000000000000000000000028a842ee28c5cdcb58000000000000000000000000000000000000000000000028a857425466f80000
+
+[PASS] test_gate_pausedByCaller() (gas: 90524427)
+Logs:
+  flags after pause 1
+  caller 0x00000000000000000000000000000000C0DE0001 0
+    accepted while paused
+  caller 0x1111111111111111111111111111111111111aBc 0
+    accepted while paused
+  caller 0x2e234DAe75C793f67A35089C9d99245E1C58470b 68
+    accepted while paused
+
+[PASS] test_mainnet_control_unauditedRefused() (gas: 62735555)
+Logs:
+  0x49677ae4
+
+[PASS] test_testnet_unauditedFactoryLaunchesAndReceivesTax() (gas: 68321881)
+Logs:
+  block 150556957
+  token 0x565C32758F080Aa316886F03D5C800183B577777
+  vault 0x9dCBCFDBaA0A85700307b0467F681ed98BA7262a
+  vault revenue (wei) 791666666666666666
+
+Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 19.61s (50.84s CPU time)
+
+Ran 5 test suites in 19.61s (77.15s CPU time): 13 tests passed, 0 failed, 0 skipped (13 total tests)
+
+# live reads
+https://bsc-testnet-dataseed.bnbchain.org chain=97 portal="v1.3.0" featureFlags=0
+https://bsc-dataseed.bnbchain.org chain=56 portal="v1.3.1" featureFlags=1

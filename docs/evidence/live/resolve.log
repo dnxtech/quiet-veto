@@ -1,0 +1,19 @@
+close: https://testnet.bscscan.com/tx/0x12cac53048696b089d7bd8e8d111ee44e55d3adef6c6566627a86b5f08dbd5d1
+blocked verdict blocked = true decrypt ms 6974
+refused as expected: blocked: tally after close: Public decryption failed
+finalize: https://testnet.bscscan.com/tx/0x6c224978ede591ed6467351d148bbd98b225a17f2ed6129c411f22abd3da7e5b
+unlock: https://testnet.bscscan.com/tx/0x3f88103e259384f8e20bac9edd4522dc42457557452e084b79e30f147d1cb864
+claimReward: https://testnet.bscscan.com/tx/0x10d83148b4bbcae4e3b72fe9344b5c2a75e644f035433ff44a44fe507b83f8fa
+unlock: https://testnet.bscscan.com/tx/0xc7058db87ee60087983ecd68f897dd86d62cc90b49194851c4a20fc96ff44ccd
+claimReward: https://testnet.bscscan.com/tx/0x287d3fd061c1f95e397c6c03aead895de95b0eb2553786c4a7c1bd9a75776009
+LIVE PASS blocked state 5 paid out 0
+close: https://testnet.bscscan.com/tx/0x8a9ac03eaebbfe664b874a68ea0a725afff710583eea206bb655875ad77bdbff
+allowed verdict blocked = false decrypt ms 11176
+refused as expected: allowed: tally after close: Public decryption failed
+finalize: https://testnet.bscscan.com/tx/0xd8a31efe14209d615d2b3bb9a04697571cccd5fd01525fcb3f72e8f8f67fa2a3
+unlock: https://testnet.bscscan.com/tx/0x1df17c27670a6e6b45cf4d223afe9378a4482b91c438a989720b1e891a0daa73
+claimReward: https://testnet.bscscan.com/tx/0x2add7e030f2f7a892491596d8f6942e2f21345735f54ce1ae50338fda350d8d0
+unlock: https://testnet.bscscan.com/tx/0x23388e7f1bcda4217ef6c8c93688259038491e83d100b4b70af21dbdbafd3950
+claimReward: https://testnet.bscscan.com/tx/0x027beb38720a6d59505cf4ef0e114f16c9f95871d4b681812df0204237f0d035
+LIVE FAIL allowed state 4 paid out 0
+balance 0.097068126099999998

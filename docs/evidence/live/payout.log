@@ -1,0 +1,5 @@
+Recorded from payout.ts after resolve.log reported "LIVE FAIL allowed" (a stale balance read):
+publicnode: blocked block 150570236 before 0.001 after 0.001 moved 0
+publicnode: allowed block 150570302 before 0.001 after 0.00055 moved 0.00045
+dataseed:   allowed block 150570302 before 0.001 after 0.00055 moved 0.00045
+Both nodes: blocked treasury 0.0009, allowed treasury 0.00045, both finalize receipts "success".

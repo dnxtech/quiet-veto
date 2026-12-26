@@ -1,0 +1,396 @@
+{
+ "txs": [
+  {
+   "label": "deploy FheProbe",
+   "hash": "0x985edf0a51cbad817f5c2b4e783a3f1e002f86085ff583e53ea8e5796586475e",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "693443",
+   "fee": "69344300000000"
+  },
+  {
+   "label": "probe.submit",
+   "hash": "0x43511cea4b9fadbcaf113defffa2968908ba48a57ecfb9b4b84289cd58c4b32a",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "350425",
+   "fee": "35042500000000"
+  },
+  {
+   "label": "probe.finalize",
+   "hash": "0x4895a19f6f839ee5d7391e65dc76cce9290137c0181fc1b907a20c04f1495ac0",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "385054",
+   "fee": "38505400000000"
+  },
+  {
+   "label": "deploy QuietVetoFactory (+ vault implementation)",
+   "hash": "0xf050432e1492dfc94975ac6d601d37c9bf6f7187b3aaa8fac7d298adea2d2f43",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "4788952",
+   "fee": "478895200000000"
+  },
+  {
+   "label": "deploy CloneHarness",
+   "hash": "0x6236974a061aeaafc6e67d347d301801b7fd9f6e9850962cb4f16f628689c66b",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "192759",
+   "fee": "19275900000000"
+  },
+  {
+   "label": "deploy CheckToken",
+   "hash": "0xa51e167e94ed09347185b231d7ae9673ae506fd1d6e9b2dc612a8bcc350c17ce",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "531163",
+   "fee": "53116300000000"
+  },
+  {
+   "label": "make vault (blocked)",
+   "hash": "0x289fef9e0db1f0fbb2eb0239d8f949dd745a9ec64dc4ad85b1e0d833451af6f2",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "226681",
+   "fee": "22668100000000"
+  },
+  {
+   "label": "make vault (allowed)",
+   "hash": "0x1ff1e5c67c3873b4ea691f283d9385ae672de606b3f956ec72fa02b9f55e3ac8",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "226681",
+   "fee": "22668100000000"
+  },
+  {
+   "label": "fund holder 1",
+   "hash": "0x882368b1308aca95dd40a4d1126b41049a70693ec824f3f6504feafcc73e50ca",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "21000",
+   "fee": "2100000000000"
+  },
+  {
+   "label": "give holder 1 tokens",
+   "hash": "0xf0522515e6ec609459854845697feb5fa4def546819d02157c13760db24114f3",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "51603",
+   "fee": "5160300000000"
+  },
+  {
+   "label": "fund holder 2",
+   "hash": "0x2463034c0d6683c8db4bf3fab1ee7f29244c153a5b5d49000761ec5b2fe7872f",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "21000",
+   "fee": "2100000000000"
+  },
+  {
+   "label": "give holder 2 tokens",
+   "hash": "0xc8470b7513c39daa931ae0074cd1551a901345e7bd918b70137be00a2a7014c9",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "51615",
+   "fee": "5161500000000"
+  },
+  {
+   "label": "revenue into blocked vault",
+   "hash": "0x5967a38bf8fbbfb82cf2cab8f0cb67a6f87856390e33f49671b4cc7823c5485e",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "23712",
+   "fee": "2371200000000"
+  },
+  {
+   "label": "sync (blocked)",
+   "hash": "0x244740a8df1643ba4740c969e74a3e849f9b0b94977253e555eb38b3e840769e",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "74717",
+   "fee": "7471700000000"
+  },
+  {
+   "label": "queueWithdrawal (blocked)",
+   "hash": "0x66c6bcd5512f5fa6dc94c4a900995ec65e0b0de597adea09fa0de17a42b299c5",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "298000",
+   "fee": "29800000000000"
+  },
+  {
+   "label": "holder 1 approve (blocked)",
+   "hash": "0x859022f15d1ebbbc983115843597a2247e2b84e7e28ffe607cc28f95a3d1613f",
+   "from": "0xbccd6223de7731bae6fcf03b03a5b912faf6568d",
+   "gasUsed": "46678",
+   "fee": "4667800000000"
+  },
+  {
+   "label": "holder 1 castBallot (blocked)",
+   "hash": "0xf9c715bcbcfa661db5ebc8cba7e2d47ed0bc2c419298b9855e4577e9b55e41ce",
+   "from": "0xbccd6223de7731bae6fcf03b03a5b912faf6568d",
+   "gasUsed": "459417",
+   "fee": "45941700000000"
+  },
+  {
+   "label": "holder 2 approve (blocked)",
+   "hash": "0x82e10e5db03780a17747de1e8b9789ddc06494fda95c637bdc1fb52677968f19",
+   "from": "0x0e0e6bb07f46e372a0b5ad886872b1b005731585",
+   "gasUsed": "46678",
+   "fee": "4667800000000"
+  },
+  {
+   "label": "holder 2 castBallot (blocked)",
+   "hash": "0x317a96708c264fed6fc6df5cbdc511858bcc18ea8b1640ec5c6b9cde2bb12085",
+   "from": "0x0e0e6bb07f46e372a0b5ad886872b1b005731585",
+   "gasUsed": "425229",
+   "fee": "42522900000000"
+  },
+  {
+   "label": "revenue into allowed vault",
+   "hash": "0xbce468425f2df9efa90f819d1013eff5397bebe1a3bf9bf18b95888419ea48c1",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "23712",
+   "fee": "2371200000000"
+  },
+  {
+   "label": "sync (allowed)",
+   "hash": "0xb16dcb3985db909c4592a8a4c16d54df5767f2e6a5cde7b1e5a48297ffc31a52",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "74717",
+   "fee": "7471700000000"
+  },
+  {
+   "label": "queueWithdrawal (allowed)",
+   "hash": "0xf735e294c06e1f834581860df3d1995988c9bbf67cdd84f4fe261f3782e1341c",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "298000",
+   "fee": "29800000000000"
+  },
+  {
+   "label": "holder 1 approve (allowed)",
+   "hash": "0xe2d5719eb2b17a5f95f5bf533ed3b2643e2bcfe6387d082b2074f5947ff4a8de",
+   "from": "0xbccd6223de7731bae6fcf03b03a5b912faf6568d",
+   "gasUsed": "46678",
+   "fee": "4667800000000"
+  },
+  {
+   "label": "holder 1 castBallot (allowed)",
+   "hash": "0xde28204fc3715b2ec22973d067e6c22e86026902d4cef6b54b68f3ce9e814db7",
+   "from": "0xbccd6223de7731bae6fcf03b03a5b912faf6568d",
+   "gasUsed": "454617",
+   "fee": "45461700000000"
+  },
+  {
+   "label": "holder 2 approve (allowed)",
+   "hash": "0x3d69b7feda23b047ba7c316cebe1cff549696d71f6e49ed10685c504c90b6146",
+   "from": "0x0e0e6bb07f46e372a0b5ad886872b1b005731585",
+   "gasUsed": "46678",
+   "fee": "4667800000000"
+  },
+  {
+   "label": "holder 2 castBallot (allowed)",
+   "hash": "0x6b0312dc84a99c841ffd27fa83d05a214b18fb3a662fa6da6036f3f91b75125d",
+   "from": "0x0e0e6bb07f46e372a0b5ad886872b1b005731585",
+   "gasUsed": "420441",
+   "fee": "42044100000000"
+  },
+  {
+   "label": "close (blocked)",
+   "hash": "0x12cac53048696b089d7bd8e8d111ee44e55d3adef6c6566627a86b5f08dbd5d1",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "173030",
+   "fee": "17303000000000"
+  },
+  {
+   "label": "finalize (blocked)",
+   "hash": "0x6c224978ede591ed6467351d148bbd98b225a17f2ed6129c411f22abd3da7e5b",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "385005",
+   "fee": "38500500000000"
+  },
+  {
+   "label": "holder 1 unlock (blocked)",
+   "hash": "0x3f88103e259384f8e20bac9edd4522dc42457557452e084b79e30f147d1cb864",
+   "from": "0xbccd6223de7731bae6fcf03b03a5b912faf6568d",
+   "gasUsed": "88499",
+   "fee": "8849900000000"
+  },
+  {
+   "label": "holder 1 claimReward (blocked)",
+   "hash": "0x10d83148b4bbcae4e3b72fe9344b5c2a75e644f035433ff44a44fe507b83f8fa",
+   "from": "0xbccd6223de7731bae6fcf03b03a5b912faf6568d",
+   "gasUsed": "52740",
+   "fee": "5274000000000"
+  },
+  {
+   "label": "holder 2 unlock (blocked)",
+   "hash": "0xc7058db87ee60087983ecd68f897dd86d62cc90b49194851c4a20fc96ff44ccd",
+   "from": "0x0e0e6bb07f46e372a0b5ad886872b1b005731585",
+   "gasUsed": "83699",
+   "fee": "8369900000000"
+  },
+  {
+   "label": "holder 2 claimReward (blocked)",
+   "hash": "0x287d3fd061c1f95e397c6c03aead895de95b0eb2553786c4a7c1bd9a75776009",
+   "from": "0x0e0e6bb07f46e372a0b5ad886872b1b005731585",
+   "gasUsed": "52740",
+   "fee": "5274000000000"
+  },
+  {
+   "label": "close (allowed)",
+   "hash": "0x8a9ac03eaebbfe664b874a68ea0a725afff710583eea206bb655875ad77bdbff",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "173030",
+   "fee": "17303000000000"
+  },
+  {
+   "label": "finalize (allowed)",
+   "hash": "0xd8a31efe14209d615d2b3bb9a04697571cccd5fd01525fcb3f72e8f8f67fa2a3",
+   "from": "0xccea8cf07421d5fce2e5ff0ba3245f138aa18f13",
+   "gasUsed": "397372",
+   "fee": "39737200000000"
+  },
+  {
+   "label": "holder 1 unlock (allowed)",
+   "hash": "0x1df17c27670a6e6b45cf4d223afe9378a4482b91c438a989720b1e891a0daa73",
+   "from": "0xbccd6223de7731bae6fcf03b03a5b912faf6568d",
+   "gasUsed": "71399",
+   "fee": "7139900000000"
+  },
+  {
+   "label": "holder 1 claimReward (allowed)",
+   "hash": "0x2add7e030f2f7a892491596d8f6942e2f21345735f54ce1ae50338fda350d8d0",
+   "from": "0xbccd6223de7731bae6fcf03b03a5b912faf6568d",
+   "gasUsed": "52740",
+   "fee": "5274000000000"
+  },
+  {
+   "label": "holder 2 unlock (allowed)",
+   "hash": "0x23388e7f1bcda4217ef6c8c93688259038491e83d100b4b70af21dbdbafd3950",
+   "from": "0x0e0e6bb07f46e372a0b5ad886872b1b005731585",
+   "gasUsed": "66599",
+   "fee": "6659900000000"
+  },
+  {
+   "label": "holder 2 claimReward (allowed)",
+   "hash": "0x027beb38720a6d59505cf4ef0e114f16c9f95871d4b681812df0204237f0d035",
+   "from": "0x0e0e6bb07f46e372a0b5ad886872b1b005731585",
+   "gasUsed": "52740",
+   "fee": "5274000000000"
+  },
+  {
+   "label": "holder 1 returns leftover",
+   "hash": "0x9627128af6794b42782308d3a177b7f9fd8560cf779ad713823d4fe6f47b4170",
+   "from": "0xbccd6223de7731bae6fcf03b03a5b912faf6568d",
+   "gasUsed": "21000",
+   "fee": "2100000000000"
+  },
+  {
+   "label": "holder 2 returns leftover",
+   "hash": "0xab2e6aea8956ab4993be5bb57d42cb2cc01ad327fd940ee851b9d61c03de9a3c",
+   "from": "0x0e0e6bb07f46e372a0b5ad886872b1b005731585",
+   "gasUsed": "21000",
+   "fee": "2100000000000"
+  }
+ ],
+ "probe": "0x532706936f29f90d912afdfac9c2ab446be5d50f",
+ "smoke": {
+  "handle": "0xc3c49394c2f8b48da3042d9c925b0a1ed4ff7e0313ff00000000000000610000",
+  "ms": 6966
+ },
+ "privacy": [
+  {
+   "label": "blocked: running tally before close",
+   "handle": "0x84d7e9030e4d89040f839e70b12d148a1a2b67d300ff00000000000000610500",
+   "refused": true,
+   "error": "Public decryption failed"
+  },
+  {
+   "label": "blocked: a single ballot",
+   "handle": "0x4d834838a072dab13e03fd973144af1fafcedb00720000000000000000610000",
+   "refused": true,
+   "error": "Public decryption failed"
+  },
+  {
+   "label": "allowed: running tally before close",
+   "handle": "0xdd68cd06fa8c2eea5027afc094ee7f2cddeff2cf7aff00000000000000610500",
+   "refused": true,
+   "error": "Public decryption failed"
+  },
+  {
+   "label": "allowed: a single ballot",
+   "handle": "0x03eca9f2322dcffd4c7398df0dcc94a5d76b4bf94e0000000000000000610000",
+   "refused": true,
+   "error": "Public decryption failed"
+  },
+  {
+   "label": "blocked: tally after close",
+   "handle": "0x84d7e9030e4d89040f839e70b12d148a1a2b67d300ff00000000000000610500",
+   "refused": true,
+   "error": "Public decryption failed"
+  },
+  {
+   "label": "allowed: tally after close",
+   "handle": "0xdd68cd06fa8c2eea5027afc094ee7f2cddeff2cf7aff00000000000000610500",
+   "refused": true,
+   "error": "Public decryption failed"
+  }
+ ],
+ "factory": "0x0050b8ccf7ace5007203d827c04039e33ef31f39",
+ "harness": "0xe60ac5453d4db28f11a0c39f81e35c9f5c1d4a58",
+ "token": "0x325267356e1c48813e1cf373ae64257e32ae012f",
+ "vaults": {
+  "blocked": {
+   "address": "0x10cEe0bB9b2b539621ba66f8d9d291C920521AF0",
+   "amount": "450000000000000",
+   "ballots": [
+    {
+     "holder": 1,
+     "object": true,
+     "handle": "0x4d834838a072dab13e03fd973144af1fafcedb00720000000000000000610000",
+     "tx": "0xf9c715bcbcfa661db5ebc8cba7e2d47ed0bc2c419298b9855e4577e9b55e41ce",
+     "gasUsed": "459417"
+    },
+    {
+     "holder": 2,
+     "object": false,
+     "handle": "0x6bc76495c18fb3713480db291354fc2fb8c41489650000000000000000610000",
+     "tx": "0x317a96708c264fed6fc6df5cbdc511858bcc18ea8b1640ec5c6b9cde2bb12085",
+     "gasUsed": "425229"
+    }
+   ],
+   "votingEnds": 1798217451,
+   "tallyHandle": "0x84d7e9030e4d89040f839e70b12d148a1a2b67d300ff00000000000000610500",
+   "verdictHandle": "0xb937e19b9977a1f9c25c93b0030e1a3e786c73bbc6ff00000000000000610000",
+   "ballotsCount": 2,
+   "totalWeight": "70000000000",
+   "blocked": true,
+   "decryptMs": 6974,
+   "clearKeys": 1,
+   "flippedRejected": true,
+   "paidOut": "0",
+   "finalState": 5,
+   "pass": true
+  },
+  "allowed": {
+   "address": "0x3D5dc3E21dBFc61515fd88cdFE296fc5BA927F2F",
+   "amount": "450000000000000",
+   "ballots": [
+    {
+     "holder": 1,
+     "object": false,
+     "handle": "0x03eca9f2322dcffd4c7398df0dcc94a5d76b4bf94e0000000000000000610000",
+     "tx": "0xde28204fc3715b2ec22973d067e6c22e86026902d4cef6b54b68f3ce9e814db7",
+     "gasUsed": "454617"
+    },
+    {
+     "holder": 2,
+     "object": true,
+     "handle": "0xfd872a2980699f5bb4c5db9c8cc9e2541e07b9ba240000000000000000610000",
+     "tx": "0x6b0312dc84a99c841ffd27fa83d05a214b18fb3a662fa6da6036f3f91b75125d",
+     "gasUsed": "420441"
+    }
+   ],
+   "votingEnds": 1798217497,
+   "tallyHandle": "0xdd68cd06fa8c2eea5027afc094ee7f2cddeff2cf7aff00000000000000610500",
+   "verdictHandle": "0x7ebf312302dea8e512c3cf83f1a211b3e98ce0d6e0ff00000000000000610000",
+   "ballotsCount": 2,
+   "totalWeight": "70000000000",
+   "blocked": false,
+   "decryptMs": 11176,
+   "clearKeys": 1,
+   "flippedRejected": true,
+   "paidOut": "0",
+   "finalState": 4,
+   "pass": false
+  }
+ }
+}

@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.local
+node_modules/
+dist/
+contracts/out/
+contracts/cache/
+contracts/dependencies/
+contracts/broadcast/
+scripts/video/out/
+.claude/
+.tools/

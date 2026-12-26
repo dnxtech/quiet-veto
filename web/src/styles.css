@@ -1,0 +1,17 @@
+:root { color-scheme: dark; font-family: ui-sans-serif, system-ui, sans-serif; background: #0d0f12; color: #e8e6e1; }
+main { max-width: 720px; margin: 0 auto; padding: 24px; }
+section { border: 1px solid #2a2e35; border-radius: 12px; padding: 20px; margin-top: 16px; }
+.balances { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; }
+.balances span { display: block; color: #8d93a0; font-size: 13px; }
+button { background: #e8e6e1; color: #0d0f12; border: 0; border-radius: 8px; padding: 10px 16px; margin: 4px 8px 4px 0; cursor: pointer; }
+button:disabled { opacity: 0.4; cursor: default; }
+input { display: block; width: 100%; box-sizing: border-box; margin: 8px 0; padding: 10px; border-radius: 8px; border: 1px solid #2a2e35; background: #15181d; color: inherit; }
+table { width: 100%; border-collapse: collapse; }
+td, th { text-align: left; padding: 6px 0; border-bottom: 1px solid #2a2e35; }
+.timer { font-size: 28px; }
+.verdict { font-size: 48px; font-weight: 800; }
+.blocked { color: #ff6b57; }
+.allowed { color: #5fd38d; }
+.warn { color: #e8b34a; }
+.error { color: #ff6b57; }
+.limits { color: #8d93a0; font-size: 14px; }

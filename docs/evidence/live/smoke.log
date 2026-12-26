@@ -1,0 +1,6 @@
+deploy FheProbe 0x532706936f29f90d912afdfac9c2ab446be5d50f
+encrypt ms 11470
+submit: https://testnet.bscscan.com/tx/0x43511cea4b9fadbcaf113defffa2968908ba48a57ecfb9b4b84289cd58c4b32a
+public decrypt ms 6966 value true
+finalize: https://testnet.bscscan.com/tx/0x4895a19f6f839ee5d7391e65dc76cce9290137c0181fc1b907a20c04f1495ac0
+SMOKE PASS

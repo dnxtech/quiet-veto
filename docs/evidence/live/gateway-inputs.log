@@ -1,0 +1,7 @@
+scanning gateway blocks 40950873n to 40952668n
+gateway chain id 10901 input verification logs scanned 322
+blocked vault + holder 1 address in the same event: 1 (tx 0x5ee9567922c379d364eb0e06a3f0a24dc889b0cf34d2702367d156ecfbb4d26a)
+blocked vault + holder 2 address in the same event: 1 (tx 0x0f4443e2268b19d7b384afa7262ec72ac4caa3a15993597a14068f0984f22d7e)
+allowed vault + holder 1 address in the same event: 1 (tx 0xe09fc350d517a938c61885c436b9bdebc8cc932f08ee2d055f5b9292714459b9)
+allowed vault + holder 2 address in the same event: 1 (tx 0x322d4214e6cee536e64ff8b46aaac3f55894bf825aa5a19aa7a916d498226014)
+ballot handles appearing in these events: 4 of 4
