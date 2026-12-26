@@ -10,7 +10,7 @@ read an individual choice. Built on BNB Smart Chain with Zama FHE and Flap Pool 
 shown only on a **local fork** (a simulation). See [Contract addresses](#contract-addresses).
 
 - App: https://dnxtech.github.io/quiet-veto/
-- Video: not uploaded yet
+- Video: https://youtu.be/utZpdykR8GM
 
 ## What it does
 
