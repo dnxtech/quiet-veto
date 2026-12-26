@@ -59,7 +59,7 @@ cd contracts && BSC_TESTNET_RPC_URL=https://bsc-testnet-dataseed.bnbchain.org fo
 | `scripts/` | Live smoke test and scripted BLOCKED and ALLOWED runs |
 | `contracts/src/demo/StandIn.sol` | Demo only: a plain token and vault, used until the Flap launch happens |
 | `web/` | One page: balances, ballot, verdict, unlock and claim |
-| `scripts/video/` | Films the demo video from real testnet runs |
+| `scripts/video/` | Films real testnet runs and cuts them into the demo video |
 
 The full picture: [docs/architecture.md](docs/architecture.md).
 
